@@ -1,0 +1,6 @@
+discord.py
+openai
+langdetect
+translate
+requests
+aiohttp
